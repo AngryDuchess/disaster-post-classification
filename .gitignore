@@ -1,0 +1,10 @@
+# Generated or downloaded locally; not part of the repository.
+data/
+artifacts/
+results/
+paper/
+.venv/
+.venv-llm/
+__pycache__/
+*.pyc
+.DS_Store
